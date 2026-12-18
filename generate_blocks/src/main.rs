@@ -1457,7 +1457,7 @@ fn main() -> std::io::Result<()> {
         writeln!(blocks_file, "        }}")?;
         writeln!(blocks_file, "    }}")?;
         writeln!(blocks_file, "")?;
-        writeln!(blocks_file, "    pub fn get_mining_time(&self, tool: &Option<Tool>) -> Option<std::time::Duration> {{")?;
+        writeln!(blocks_file, "    pub fn get_mining_time(&self, tool: &Option<Tool>) -> MiningTime {{")?;
         writeln!(blocks_file, "        get_mining_time(self, tool)")?;
         writeln!(blocks_file, "    }}")?;
         writeln!(blocks_file, "")?;
